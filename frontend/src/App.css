@@ -1489,6 +1489,20 @@
   background: white;
 }
 
+.approach-featured-image {
+  max-width: 1000px;
+  margin: 3rem auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.featured-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .approach-content {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
