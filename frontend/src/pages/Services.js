@@ -86,6 +86,42 @@ const Services = () => {
 
       <section className="services-cta-section">
         <div className="container">
+          {/* Visual Trust Section */}
+          <div className="services-visual-section">
+            <div className="visual-grid">
+              <div className="visual-item">
+                <img 
+                  src={clinicInfo.images.dentistWorking} 
+                  alt="Professional dental treatment" 
+                  className="visual-image"
+                />
+                <div className="visual-overlay">
+                  <h3>Expert Care</h3>
+                </div>
+              </div>
+              <div className="visual-item">
+                <img 
+                  src={clinicInfo.images.beautifulSmile} 
+                  alt="Beautiful smile results" 
+                  className="visual-image"
+                />
+                <div className="visual-overlay">
+                  <h3>Beautiful Results</h3>
+                </div>
+              </div>
+              <div className="visual-item">
+                <img 
+                  src={clinicInfo.images.happyPatient} 
+                  alt="Happy satisfied patient" 
+                  className="visual-image"
+                />
+                <div className="visual-overlay">
+                  <h3>Happy Patients</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+          
           <div className="cta-content">
             <h2 className="cta-title">Not Sure Which Service You Need?</h2>
             <p className="cta-subtitle">Call us for a consultation and we'll guide you to the right treatment</p>
