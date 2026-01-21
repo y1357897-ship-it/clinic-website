@@ -32,7 +32,11 @@ const Home = () => {
   return (
     <div className="home-page">
       {/* Hero Section */}
-      <section className="hero-section">
+      <section className="hero-section" style={{
+        backgroundImage: `linear-gradient(135deg, rgba(240, 247, 255, 0.95) 0%, rgba(232, 241, 252, 0.95) 100%), url(${clinicInfo.images.hero})`,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center'
+      }}>
         <div className="hero-content">
           <div className="hero-badge">
             <span>CGHS Empaneled</span>
