@@ -13,7 +13,17 @@ export const clinicInfo = {
   },
   rating: 4.6,
   reviewCount: 154,
-  mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.9876543210123!2d77.2167!3d28.6289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM3JzQ0LjAiTiA3N8KwMTMnMDAuMSJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+  mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.9876543210123!2d77.2167!3d28.6289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM3JzQ0LjAiTiA3N8KwMTMnMDAuMSJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin",
+  images: {
+    hero: "https://images.pexels.com/photos/287237/pexels-photo-287237.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    about: "https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    dentistWorking: "https://images.pexels.com/photos/3945611/pexels-photo-3945611.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    patientCare: "https://images.pexels.com/photos/3946835/pexels-photo-3946835.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    modernEquipment: "https://images.pexels.com/photos/305564/pexels-photo-305564.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    happyPatient: "https://images.pexels.com/photos/3845550/pexels-photo-3845550.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    beautifulSmile: "https://images.pexels.com/photos/3845856/pexels-photo-3845856.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    trustBuilding: "https://images.pexels.com/photos/5622269/pexels-photo-5622269.jpeg?auto=compress&cs=tinysrgb&w=1920"
+  }
 };
 
 export const keyFeatures = [
