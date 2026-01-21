@@ -113,6 +113,16 @@ const About = () => {
       <section className="approach-section">
         <div className="container">
           <h2 className="section-title">Our Approach to Patient Care</h2>
+          
+          {/* Feature Image Section */}
+          <div className="approach-featured-image">
+            <img 
+              src={clinicInfo.images.patientCare} 
+              alt="Professional dental care" 
+              className="featured-image"
+            />
+          </div>
+          
           <div className="approach-content">
             <div className="approach-item">
               <h3 className="approach-title">Patient-First Philosophy</h3>
