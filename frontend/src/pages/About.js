@@ -27,6 +27,15 @@ const About = () => {
               <p className="content-paragraph">
                 With a 4.6-star rating and over 154 positive reviews, our reputation speaks to our commitment to excellence. Our patients consistently praise our professional approach, painless treatment protocols, and the clean, modern environment we maintain.
               </p>
+              
+              {/* About Image */}
+              <div className="about-image-wrapper">
+                <img 
+                  src={clinicInfo.images.about} 
+                  alt="Modern dental clinic interior" 
+                  className="about-image"
+                />
+              </div>
             </div>
             
             <div className="about-stats">
