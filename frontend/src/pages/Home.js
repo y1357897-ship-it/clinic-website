@@ -32,7 +32,7 @@ const Home = () => {
   return (
     <div className="home-page">
       {/* Hero Section */}
-      <section className="hero-section" style={{
+      <section className="hero-section !shadow-md !bg-[rgba(255,255,255,0)]" style={{
         backgroundImage: `linear-gradient(135deg, rgba(240, 247, 255, 0.95) 0%, rgba(232, 241, 252, 0.95) 100%), url(${clinicInfo.images.hero})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center'
@@ -72,15 +72,15 @@ const Home = () => {
       <section className="features-section">
         <div className="container">
           <div className="features-grid">
-            {keyFeatures.map((feature) => (
-              <div key={feature.id} className="feature-card">
+            {keyFeatures.map((feature) =>
+            <div key={feature.id} className="feature-card">
                 <div className="feature-icon-wrapper">
                   <IconComponent iconName={feature.icon} className="feature-icon" />
                 </div>
                 <h3 className="feature-title">{feature.title}</h3>
                 <p className="feature-description">{feature.description}</p>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -94,8 +94,8 @@ const Home = () => {
           </div>
           
           <div className="services-grid">
-            {topServices.map((service) => (
-              <Card key={service.id} className="service-card">
+            {topServices.map((service) =>
+            <Card key={service.id} className="service-card">
                 <CardHeader>
                   <div className="service-icon-wrapper">
                     <IconComponent iconName={service.icon} className="service-icon" />
@@ -113,7 +113,7 @@ const Home = () => {
                   </Link>
                 </CardContent>
               </Card>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -126,13 +126,13 @@ const Home = () => {
           </div>
           
           <div className="why-choose-grid">
-            {whyChooseUs.map((reason) => (
-              <div key={reason.id} className="why-choose-card">
+            {whyChooseUs.map((reason) =>
+            <div key={reason.id} className="why-choose-card">
                 <IconComponent iconName={reason.icon} className="why-icon" />
                 <h4 className="why-title">{reason.title}</h4>
                 <p className="why-description">{reason.description}</p>
               </div>
-            ))}
+            )}
           </div>
         </div>
       </section>
@@ -152,9 +152,9 @@ const Home = () => {
             
             <div className="testimonial-content">
               <div className="testimonial-stars">
-                {[...Array(testimonials[currentTestimonial].rating)].map((_, i) => (
-                  <Star key={i} className="star-filled" fill="currentColor" />
-                ))}
+                {[...Array(testimonials[currentTestimonial].rating)].map((_, i) =>
+                <Star key={i} className="star-filled" fill="currentColor" />
+                )}
               </div>
               <p className="testimonial-text">"{testimonials[currentTestimonial].text}"</p>
               <div className="testimonial-author">
@@ -169,13 +169,13 @@ const Home = () => {
           </div>
           
           <div className="carousel-dots">
-            {testimonials.map((_, index) => (
-              <button
-                key={index}
-                onClick={() => setCurrentTestimonial(index)}
-                className={`dot ${index === currentTestimonial ? 'active' : ''}`}
-              />
-            ))}
+            {testimonials.map((_, index) =>
+            <button
+              key={index}
+              onClick={() => setCurrentTestimonial(index)}
+              className={`dot ${index === currentTestimonial ? 'active' : ''}`} />
+
+            )}
           </div>
         </div>
       </section>
@@ -230,8 +230,8 @@ const Home = () => {
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Pearl White Dental Clinic Location"
-              />
+                title="Pearl White Dental Clinic Location" />
+
             </div>
           </div>
         </div>
@@ -250,8 +250,8 @@ const Home = () => {
           </a>
         </div>
       </section>
-    </div>
-  );
+    </div>);
+
 };
 
 export default Home;
