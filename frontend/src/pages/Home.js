@@ -37,7 +37,7 @@ const Home = () => {
         backgroundSize: 'cover',
         backgroundPosition: 'center'
       }}>
-        <div className="hero-content">
+        <div className="hero-content !opacity-[87%] !bg-[#D3DCE5]">
           <div className="hero-badge">
             <span>CGHS Empaneled</span>
             <span className="separator">|</span>
